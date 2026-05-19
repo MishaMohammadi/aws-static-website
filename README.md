@@ -15,7 +15,6 @@ A simple static website hosted using AWS S3 Static Website Hosting service.
 - Cloud hosting using Amazon S3
 
 ## 📸 Project Preview
-
 ![Website Screenshot](static-website-screenshot.png)
 
 ## 🌐 Live Website
